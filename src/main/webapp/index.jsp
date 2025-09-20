@@ -8,8 +8,10 @@
 </head>
 <body>
 		<h1>Sistema Isil Dea2</h1>
-		Correo: <input type="email"><br><br>
-		Contraseña: <input type="password"><br><br>
-		<button>Ingresar</button>
+		<form action="login" method="POST">
+		<input type="hidden" name="opcion" value="validarUsuario">
+			Correo: <input type="email" name="correo"><br><br>
+			Contraseña: <input type="password" name="contrasenha"><br><br>
+			<button>Ingresar</button>
+		</form>
 </body>
-</html>
